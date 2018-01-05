@@ -3,16 +3,20 @@ RendaJS can be imported into any HTML / web project using the script ta. To use 
 1. Download or clone the RendaJS Repository on GitHub
    * Using the git command line tool, you can simply run:
      > git clone https://github.com/zinoadidi/RendaJS.git
-   * Or you can download from 
-Navigate to the directory structure as shown below and copy renda.js into your own project. Alternatively, you can navigate to the sample project folder and copy one of the sample projects into your local server folder.
-RendaJS
-build
-js
-renda.js
-ts
-sample
-src
-Before you run your new project, you will be required to configure some application settings.
+   * You can download the repository from the GitHub page too https://github.com/zinoadidi/RendaJS
+   * Alternatively, you can download renda.js file via [This Link](http://zinoadidi.com.ng/downloads/renda/renda.js)
+
+2. Navigate to the directory structure as shown below and copy renda.js into your own project. Alternatively, you can navigate to the sample project folder and copy one of the sample projects into your local server folder.
+
+`RendaJS`
+    `build`
+      `js`
+       `renda.js`
+      `ts`
+    `sample`
+    `src`
+
+3. Before you run your new project, you will be required to configure some application settings.
 If you are using any of the sample projects, your config file can be found in 'app/config.js'.
 If you are setting up a custom project, create an app folder in the root folder of your project suct that your app folder is located in 'my_project/app'. Create a config.js file in your app folder.
 Add the following code to the file:
