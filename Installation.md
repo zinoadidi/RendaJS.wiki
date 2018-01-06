@@ -1,4 +1,4 @@
-RendaJS can be imported into any HTML / web project using the script ta. To use Renda in your project, please follow the steps below:
+RendaJS can be imported into any HTML / web project using the script tag. To use Renda in your project, please follow the steps below:
 
 1. Download or clone the RendaJS Repository on GitHub
    * Using the git command line tool, you can simply run:
