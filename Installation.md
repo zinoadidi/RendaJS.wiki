@@ -6,6 +6,26 @@ RendaJS can be imported into any HTML / web project using the script tag. To use
    * You can download the repository from the GitHub page too https://github.com/zinoadidi/RendaJS
    * Alternatively, you can download renda.js file via [This Link](http://zinoadidi.com.ng/downloads/renda/renda.js)
 
+
+Please Note the advised directory structure for your Renda project outlined below:
+
+```
+   - my_project
+     - app
+       - assets
+        - js
+        - css
+        - img 
+       - view
+         - pages
+         - components       
+       - controllers
+       - models
+       - services
+       - routes
+       - config.js
+     - index.html
+```
 2. Navigate to the directory structure as shown below and copy renda.js into your own project. Alternatively, you can navigate to the sample project folder and copy one of the sample projects into your local server folder.
 
 ```
@@ -18,9 +38,10 @@ RendaJS can be imported into any HTML / web project using the script tag. To use
     src
 ```
 3. Before you run your new project, you will be required to configure some application settings.
-If you are using any of the sample projects, your config file can be found in 'app/config.js'.
-If you are setting up a custom project, create an app folder in the root folder of your project suct that your app folder is located in 'my_project/app'. Create a config.js file in your app folder.
-Add the following code to the file:
+  * If you are using any of the sample projects, your config file can be found in 'app/config.js'.
+  * If you are setting up a custom project, create an app folder in the root folder of your project such that your app folder is located in 'my_project/app'. 
+  * Create a config.js file in your app folder.
+  * Add the following code to the file:
 ```
 /*App settings*/
 var appSettings = {
@@ -58,7 +79,16 @@ var appSettings = {
 };
 renda.config(appSettings);
 ```
-Note that, Renda will not start until you call the .config(appSettings) function.
+Your app folder should look like this now:
+```
+   - my_project
+     - app
+       - assets
+        - js
+         - renda.js
+       - config.js
+     - index.html
+```
 Before running your app, make sure your index.html file includes all app files in the following order:
 ```
 <script type="text/javascript" scr='path-to/jquery-lib'></script>
@@ -70,3 +100,20 @@ Before running your app, make sure your index.html file includes all app files i
 <script type="text/javascript" scr='path-to/config.js'></script>
 <script type="text/javascript" scr='path-to/app.js'></script>
 ```
+
+Navigate to your 'app/' folder and create a view folder and a page folder inside your view folder; then create a 'home.html' file in the page folder as shown below.
+```
+   - my_project
+     - app
+       - assets
+        - js
+         - renda.js
+       - config.js
+     - index.html
+```
+Since this is an hello world application, paste the following html snippet into the home.html file and save it.
+
+  <center>
+    <h6>Welcome to Renda</h6>
+  </center>
+Make sure your app is hosted on a local server, any server that supports javascript application is sufficient. Navigate to the address of your app and you should see welcome to renda displayed on the screen.
