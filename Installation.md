@@ -89,16 +89,30 @@ Your app folder should look like this now:
        - config.js
      - index.html
 ```
-Before running your app, make sure your index.html file includes all app files in the following order:
+Before running your app, make sure your index.html file includes all app files in the following order and also your display element as specified in `renda.Config.displayContainer`:
 ```
-<script type="text/javascript" scr='path-to/jquery-lib'></script>
-<script type="text/javascript" scr='path-to/other-libs'></script>
-<script type="text/javascript" scr='path-to/Renda.JS'></script>
-<script type="text/javascript" scr='path-to/models.JS'></script>
-<script type="text/javascript" scr='path-to/other-app-js-files.JS'></script>
-<!-- YOu should consider including config.js before your main app.js script -->
-<script type="text/javascript" scr='path-to/config.js'></script>
-<script type="text/javascript" scr='path-to/app.js'></script>
+<!DOCTYPE html>
+<html>
+<head>    
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script type="text/javascript" scr='path-to/jquery-lib'></script>
+    <script type="text/javascript" scr='path-to/other-libs'></script>
+    <script type="text/javascript" scr='path-to/Renda.JS'></script>
+    <script type="text/javascript" scr='path-to/models.JS'></script>
+    <script type="text/javascript" scr='path-to/other-app-js-files.JS'></script>
+    <!-- You should consider including config.js before your app.js script -->
+    <script type="text/javascript" scr='path-to/config.js'></script>
+    <script type="text/javascript" scr='path-to/app.js'></script>
+</head>
+<body>
+    <div id="display">
+     <!-- Your pages will appear here -->
+    </div>
+</body>
+</html>
 ```
 
 Navigate to your 'app/' folder and create a 'view' folder and a 'pages' folder inside your 'app/view/' folder; then create a 'home.html' file in the 'app/view/pages' folder as shown below.
@@ -127,12 +141,26 @@ Make sure your app is hosted on a server, any local server that supports javascr
        - assets
          - js
            - renda.js
+         - css
+         - img
        - views
         - pages
          - home.html
         - components
-         - SampleComponent.html
-       -  controller
+         - sampleComponent.html
+       - controllers
+         - app.js
+         - otherControllers.js
+       - models
+       - services
        - config.js
      - index.html
 ```
+
+### app folder
+This is the root folder of the application.
+### index.html file
+This is the root file of your application. All libraries, reusable scripts, and styles are to be included in this file.
+Please Note: Your global display element should also be included in this page.
+### app/assets
+Contains app resources including scripts, styles, images, and libraries.
