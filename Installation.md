@@ -119,3 +119,20 @@ Since this is a hello world application, paste the following HTML snippet into t
   </center>
 ```
 Make sure your app is hosted on a server, any local server that supports javascript applications is sufficient. Navigate to the address of your app on the server (example: http://localhost/my_project/) and you should see 'welcome to Renda' displayed in your browser window.
+
+4. The following folder structure shows a typical Renda Project
+```
+   - my_project
+     - app
+       - assets
+         - js
+           - renda.js
+       - views
+        - pages
+         - home.html
+        - components
+         - SampleComponent.html
+       -  controller
+       - config.js
+     - index.html
+```
