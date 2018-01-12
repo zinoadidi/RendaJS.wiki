@@ -101,19 +101,21 @@ Before running your app, make sure your index.html file includes all app files i
 <script type="text/javascript" scr='path-to/app.js'></script>
 ```
 
-Navigate to your 'app/' folder and create a view folder and a page folder inside your view folder; then create a 'home.html' file in the page folder as shown below.
+Navigate to your 'app/' folder and create a 'view' folder and a 'pages' folder inside your 'app/view/' folder; then create a 'home.html' file in the 'app/view/pages' folder as shown below.
 ```
    - my_project
      - app
        - assets
-        - js
-         - renda.js
+       - views
+        - pages
+         - home.html
        - config.js
      - index.html
 ```
-Since this is an hello world application, paste the following html snippet into the home.html file and save it.
-
+Since this is a hello world application, paste the following HTML snippet into the home.html file and save it.
+```
   <center>
     <h6>Welcome to Renda</h6>
   </center>
-Make sure your app is hosted on a local server, any server that supports javascript application is sufficient. Navigate to the address of your app and you should see welcome to renda displayed on the screen.
+```
+Make sure your app is hosted on a server, any local server that supports javascript applications is sufficient. Navigate to the address of your app on the server (example: http://localhost/my_project/) and you should see 'welcome to Renda' displayed in your browser window.
